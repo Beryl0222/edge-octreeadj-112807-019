@@ -205,6 +205,16 @@
       0.4
     ]
   ],
+  "amended_cell": [
+    "C101",
+    1,
+    0.25,
+    [
+      0,
+      3
+    ],
+    "visible"
+  ],
   "tensors": [
     "fine_vol",
     "grad",
